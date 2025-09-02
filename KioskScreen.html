@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kiosk Display</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: white;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      width: 100vw;
+    }
+    .video-half {
+      flex: 0 0 30%;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .video-half iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .booking-half {
+      flex: 1;
+    }
+    .booking-half iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="video-half">
+      <iframe 
+        src="https://www.youtube.com/embed/HvJVJ6rRbD0?autoplay=1&loop=1&mute=1&playlist=HvJVJ6rRbD0&controls=0&modestbranding=1&rel=0&showinfo=0" 
+        allow="autoplay; encrypted-media" 
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="booking-half">
+      <iframe 
+        src="https://ehr.charmtracker.com/publicCal.sas?method=getCal&digest=9db46c5d901fa2b4095d05e1306157be5b60d68dbcc5679aad75bd174e98f7275385f436ad42bc026a0903832426cb21c2fe0580a6189219">
+      </iframe>
+    </div>
+  </div>
+</body>
+</html>
